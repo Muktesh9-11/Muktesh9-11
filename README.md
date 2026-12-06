@@ -7,7 +7,7 @@
 
 <h6 align="left">
 🔭 I’m currently doing <b>Competitive Programming / WebDev</b><br><br>
-🌱 I’m currently learning <b>CS Fundamentals and Development</b><br><br>
+🌱 I’m currently learning <b>CS Fundamentals and Artificial Intelligence</b><br><br>
 👯 I’m looking to collaborate in <b>Competitive Programming and Development</b><br><br>
 🤝 I’m open to work for <b>Software Development</b><br><br>
 📫 How to reach me: <b>mukteshbodkhe04@gmail.com</b><br><br>
